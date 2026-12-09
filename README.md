@@ -32,14 +32,14 @@ Built for **darktide mods download pc** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[darinsn.nexustool.fun](https://darinsn.nexustool.fun/)** |
-| **Full URL** | `https://darinsn.nexustool.fun/` |
+| **Direct link** | **[darinsn.moltora.com](https://darinsn.moltora.com/)** |
+| **Full URL** | `https://darinsn.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[darinsn.nexustool.fun](https://darinsn.nexustool.fun/)** in your browser
+1. Open **[darinsn.moltora.com](https://darinsn.moltora.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
